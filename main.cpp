@@ -48,7 +48,7 @@ if (username == "admin" && pass == "1234") {
     cout << "Access denied." << endl; 
 }
 
-// part c: 
+// part c: see if you qualify for a free pass
 
 // declare variables for age and day of the week
 int age;
@@ -73,3 +73,4 @@ if (age <= 12 || isTuesday) {
 }
 return 0; 
 }
+
